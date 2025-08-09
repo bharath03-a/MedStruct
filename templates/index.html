@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Medication List Structuring Demo</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="A demo that uses AI to extract structured data from unstructured medication lists."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/static/favicon.svg" />
+    <link rel="stylesheet" href="/static/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Google+Sans+Text:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="page-wrapper">
+    <div class="header-container">
+      <h1>
+        <strong>MedStruct</strong>:
+        <span class="brand-split">Medication List Structuring</span>
+      </h1>
+      <p class="banner-description">
+        This demo uses an AI model to parse unstructured medication lists and
+        extract key entities like drug name, dosage, and frequency.
+      </p>
+    </div>
+
+    <div class="samples-container card">
+      <h3>Select a Sample Medication List</h3>
+      <div class="sample-buttons">
+        </div>
+    </div>
+
+    <div class="text-area-container card">
+      <div class="text-area-wrapper input-wrapper">
+        <div class="input-header">
+          <h2>Input</h2>
+          <label class="prompt-toggle"
+            ><input type="checkbox" id="prompt-toggle" /> View Prompt</label
+          >
+        </div>
+        <div id="input-text-container" class="input-container">
+          <textarea
+            id="input-text"
+            class="large-text-area"
+            placeholder="Enter a medication list here or load a sample..."
+            spellcheck="false"
+          ></textarea>
+        </div>
+        <div id="prompt-output" class="raw-json" style="display: none"></div>
+      </div>
+
+      <div class="text-area-wrapper" id="output-container">
+        <div class="output-header">
+          <h2>Output</h2>
+          <label class="raw-toggle"
+            ><input type="checkbox" id="raw-toggle" /> Raw Data</label
+          >
+        </div>
+        <div id="output-text-container" class="output-container">
+          <pre
+            id="output-text"
+            class="large-text-area output-text"
+            placeholder="Structured output will appear here..."
+          ></pre>
+          <div
+            id="raw-output"
+            class="raw-json output-text"
+            style="display: none"
+          ></div>
+          <div
+            id="loading-overlay"
+            class="loading-overlay"
+            style="display: none"
+          >
+            <div class="spinner"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="action-bar">
+      <div class="model-selector">
+        <label for="model-select">Model:</label>
+        <select id="model-select">
+          <option value="gemini-2.5-flash">Gemini 2.5 Flash</option>
+        </select>
+      </div>
+      <button id="predict-button">Process</button>
+    </div>
+
+    <script type="module" src="/static/script.js"></script>
+  </body>
+</html>

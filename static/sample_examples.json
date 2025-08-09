@@ -1,0 +1,32 @@
+{
+    "MED_SAMPLES": [
+        { 
+              "name": "Continuity of Care Document", 
+              "tag": "CCD", 
+              "tagClass": "tag-purple", 
+              "text": "",
+              "file": "data/continuity_care.xml"
+          },
+          { 
+              "name": "Discharge Summary", 
+              "tag": "Discharge", 
+              "tagClass": "tag-red", 
+              "text": "",
+              "file": "data/discharge_summary.xml"
+          },
+          { 
+              "name": "Oncology Report", 
+              "tag": "Oncology", 
+              "tagClass": "tag-green",
+              "text": "",
+              "file": "data/oncology.xml"
+          },
+          { 
+              "name": "Pediatric Medication List", 
+              "tag": "Pediatric", 
+              "tagClass": "tag-orange",
+              "text": "",
+              "file": "data/pediatric.xml"
+          }
+    ]
+}
