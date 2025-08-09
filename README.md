@@ -194,33 +194,14 @@ curl -X POST http://localhost:5000/predict \
 ### GET `/api/samples`
 Retrieve available sample medication lists.
 
-## Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
 ## Acknowledgments
 
 - Built with [LangExtract](https://github.com/langchain-ai/langextract) for robust entity extraction
 - Powered by Google's Gemini language models
 - Inspired by the need for better clinical data structuring
 
-## Support
-
-For issues, questions, or contributions:
-- Open an issue on GitHub
-- Check the documentation in the code comments
-- Review the sample data in the `data/` directory
-
 ---
 
-**Note**: This tool is for demonstration and research purposes. Always validate extracted medical information with qualified healthcare professionals before clinical use.
+**Note**: This tool is for demonstration and research purposes. And the clinical notes which were used in the examples were AI genereated. Always validate extracted medical information with qualified healthcare professionals before clinical use.
 
 
